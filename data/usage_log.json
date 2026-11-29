@@ -398,5 +398,14 @@
   "cache_read": 39243,
   "output": 22209,
   "usd_estimate": 0.4233
+ },
+ {
+  "date": "2026-11-29",
+  "analyses": 2,
+  "input": 11983,
+  "cache_write": 2908,
+  "cache_read": 0,
+  "output": 2022,
+  "usd_estimate": 0.0515
  }
 ]
